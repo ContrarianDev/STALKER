@@ -1,0 +1,16 @@
+# Prerequisites / Compiled Binaries
+build/
+bin/
+lib/
+.pio/
+.vscode/
+.clangd/
+*.elf
+*.bin
+*.hex
+
+# Data logs and local configs
+*.log
+*.local.txt
+.DS_Store
+Thumbs.db
